@@ -11,7 +11,7 @@
 ### Неделя 1
 Диаграмма классов✔️
 
-[UseCase-даиграмма](usecase.drawio)✔️
+[UseCase-диагрмма](https://github.com/m0tja5k/MorskojBojTMP/blob/1b31458bdd5875a66ee4f8606eb5361fd4bea246/usecase.drawio)✔️
 
 Demo-server✔️
 ### Неделя 2
