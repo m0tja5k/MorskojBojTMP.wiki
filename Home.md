@@ -15,11 +15,10 @@
 
 Demo-server✔️
 ### Неделя 2
-DB-сервер в Singletone
-
-Клиент в Singletone
+DB-сервер в Singletone✔️
+Организация Docker✔️
 ### Неделя 3
-Организация Docker
+Клиент в Singletone
 
 Оконный интерфейс клиента
 ### Неделя 4
