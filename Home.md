@@ -18,8 +18,7 @@ Demo-server✔️
 ### Неделя 2
 DB-сервер в Singletone✔️  
 Организация Docker✔️
-### Неделя 3
-Клиент в Singletone  
+### Неделя 3  
 Оконный интерфейс клиента
 ### Неделя 4
 Data-base на Singletone✔️  
