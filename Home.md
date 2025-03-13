@@ -23,7 +23,7 @@ DB-сервер в Singletone✔️
 Оконный интерфейс клиента
 ### Неделя 4
 Data-base на Singletone✔️ 
-
+Клиент на Singletone
 
 ㅤ
 ㅤ
